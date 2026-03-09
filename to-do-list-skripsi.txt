@@ -1,0 +1,2 @@
+1. Mencari journal dengan topik word embedding, natural language processing, deep learning, neural network, convolutional neural network
+2. Review journal kemudian membuat annotated bibliography
